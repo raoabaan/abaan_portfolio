@@ -1,0 +1,1 @@
+Place your current, verified CV PDF in this folder and name it Abaan-CV.pdf. The website's View CV button points to that exact path. Do not publish this placeholder file as your CV.

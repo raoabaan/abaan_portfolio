@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep private/local drafts out of the public repository
+*.env
+.env
+.env.*
